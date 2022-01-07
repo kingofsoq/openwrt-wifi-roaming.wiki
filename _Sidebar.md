@@ -1,2 +1,1 @@
-Home
-Definition
+Home page -- Introduction section.
