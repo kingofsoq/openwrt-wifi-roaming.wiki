@@ -1,3 +1,3 @@
-Welcome to wiki!
+# Welcome to wiki!
 
-Internet become essentially important nowadays. due pandemic this whole year, it become more and more important for supporting people working through their gadget. we're tried to make a distance for health and safety.
+Internet become essentially important nowadays. due pandemic this whole year, it become more and more important for supporting people working through their gadget. we're tried to make a distance for health and safety. so this internet come handy for helping workers work from home, helping student studying from home as well. but unfortunately not all type kind a job can be handled remotely, let's see my word will obsolete in future.
